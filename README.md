@@ -16,6 +16,8 @@ This document serves as both a quick start guide to Redis and a detailed resourc
 
 ## Table of contents
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/redis&ref=unstable&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/redis&ref=unstable&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/redis&ref=unstable&action=deploy)
+
 - [What is Redis?](#what-is-redis)
   - [Key use cases](#key-use-cases)
 - [Why choose Redis?](#why-choose-redis)
